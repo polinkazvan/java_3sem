@@ -1,0 +1,22 @@
+ROCK;Bohemian Rhapsody;Queen;355;true
+ROCK;Smells Like Teen Spirit;Nirvana;301;true
+POP;Shape of You;Ed Sheeran;234;1
+POP;Blinding Lights;The Weeknd;200;1
+JAZZ;Take Five;Dave Brubeck;324;Saxophone
+JAZZ;So What;Miles Davis;562;Trumpet
+CLASSICAL;Symphony No. 5;Herbert von Karajan;450;Beethoven;Berlin Philharmonic
+CLASSICAL;The Four Seasons: Spring;Itzhak Perlman;600;Vivaldi;Israel Philharmonic
+ELECTRONIC;Strobe;deadmau5;634;128;false
+ELECTRONIC;Levels;Avicii;200;126;true
+HIP_HOP;Still D.R.E.;Dr. Dre;270;Snoop Dogg
+HIP_HOP;Lose Yourself;Eminem;326;none
+POLKA;Unknown Style;Someone;200;abc
+ROCK;Negative Duration;Someone;-50;true
+JAZZ;;Nobody;300;Piano
+CLASSICAL;Too Few Fields;Someone;300;Mozart
+POP;Bad Chart;Someone;210;-3
+ELECTRONIC;Bad Bpm;DJ;250;abc;true
+ROCK;Bad Solo;Band;240;maybe
+ROCK;Bad Duration;Band;abc;true
+POP;No Artist;;200;5
+ELECTRONIC;Bad Remix;DJ;300;125;maybe

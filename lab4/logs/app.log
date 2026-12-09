@@ -1,0 +1,33 @@
+22:18:10.162 WARN  DiscCreator - Line 2 skipped: unknown style POLKA
+22:18:10.166 WARN  DiscCreator - Line 4 skipped: Title is empty
+22:18:10.169 DEBUG DiscCreator - Line 5: created PopComposition {title= 'Shape of You', artist= 'Ed Sheeran', duration= 234 sec, style= POP, chartPosition= 1}
+22:18:10.169 INFO  DiscCreator - Disc created with 2 compositions
+22:18:10.172 WARN  CompositionFactory - Invalid value 'maybe', default false used
+22:22:47.693 WARN  CompositionFactory - Invalid value 'maybe', default false used
+22:22:55.878 INFO  CompositionReader - Read 22 lines from src/main/resources/compositions.txt
+22:22:55.881 ERROR CompositionReader - Cannot read file no_such_file.txt
+22:22:55.883 WARN  CompositionFactory - Not a number: 'abc', default 100 used
+22:22:55.884 WARN  CompositionFactory - Value must be positive: '-3', default 100 used
+22:22:55.886 INFO  DiscService - Total duration: 0 sec
+22:22:55.887 INFO  DiscService - Found 1 compositions with duration from 250 to 350 sec
+22:22:55.887 INFO  DiscService - Total duration: 900 sec
+22:22:55.888 INFO  DiscService - Found 0 compositions with duration from 1000 to 2000 sec
+22:22:55.889 INFO  DiscService - Found 2 compositions with duration from 200 to 300 sec
+22:22:55.889 WARN  DiscService - Wrong range: min 400 is greater than max 200
+22:22:55.890 INFO  DiscService - Compositions sorted by style
+22:22:55.893 WARN  CompositionFactory - Not a number: 'abc', default 120 used
+22:22:55.894 WARN  CompositionFactory - Invalid value 'maybe', default false used
+22:22:55.896 INFO  DiscCreator - Disc created with 0 compositions
+22:22:55.898 DEBUG DiscCreator - Line 1: created RockComposition {title= 'Bohemian Rhapsody', artist= 'Queen', duration= 355 sec, style= ROCK, hasGuitarSolo= true}
+22:22:55.899 DEBUG DiscCreator - Line 2: created JazzComposition {title= 'Take Five', artist= 'Dave Brubeck', duration= 324 sec, style= JAZZ, leadInstrument= 'Saxophone'}
+22:22:55.899 INFO  DiscCreator - Disc created with 2 compositions
+22:22:55.900 WARN  DiscCreator - Line 1 skipped: Duration must be positive: -50
+22:22:55.900 INFO  DiscCreator - Disc created with 0 compositions
+22:22:55.900 WARN  DiscCreator - Line 1 skipped: unknown style POLKA
+22:22:55.901 INFO  DiscCreator - Disc created with 0 compositions
+22:22:55.901 DEBUG DiscCreator - Line 1: created RockComposition {title= 'Bohemian Rhapsody', artist= 'Queen', duration= 355 sec, style= ROCK, hasGuitarSolo= true}
+22:22:55.905 WARN  DiscCreator - Line 2 skipped: unknown style POLKA
+22:22:55.905 WARN  DiscCreator - Line 4 skipped: Title is empty
+22:22:55.905 DEBUG DiscCreator - Line 5: created PopComposition {title= 'Shape of You', artist= 'Ed Sheeran', duration= 234 sec, style= POP, chartPosition= 1}
+22:22:55.905 INFO  DiscCreator - Disc created with 2 compositions
+22:22:55.908 WARN  CompositionFactory - Invalid value 'maybe', default false used
